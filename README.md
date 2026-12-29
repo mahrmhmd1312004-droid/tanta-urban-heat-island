@@ -4,7 +4,10 @@ How much hotter the ground inside Tanta is than the farmland around it, where in
 the city the heat concentrates, and how that heat relates to green cover and building
 density. Built from Landsat 8 Collection 2 Level-2 thermal imagery.
 
-![Tanta urban heat island map](tanta_uhi_sheet.png)
+![Surface urban heat island of Tanta](tanta_uhi_sheet_en.png)
+
+The same sheet in Arabic: [tanta_uhi_sheet_ar.png](tanta_uhi_sheet_ar.png) — identical
+figure, raster and numbers, with every label in Arabic.
 
 ## The question
 
@@ -74,6 +77,12 @@ the rural mean); the temperature legend with the area each class covers inside t
 city; and a small locator of Egypt with Tanta marked. The scale bar sits bottom left
 and the north arrow bottom right, in the white margin under the map, never on the
 data. The sources and the credit close the rail.
+
+The sheet exists in two languages: `tanta_uhi_sheet_en` is the English one and is the
+figure published above, `tanta_uhi_sheet_ar` is the same figure with the labels in
+Arabic, which is the version Maher uses himself. Same raster, same margins, same
+composition; only the words change, and the English title is set smaller because the
+Latin line is longer than the Arabic one at the same size.
 
 The whole sheet is set in one type family, IBM Plex Sans Arabic, with hierarchy from
 weight rather than size. Every label names the quantity it measures rather than
@@ -163,7 +172,8 @@ map carries its scale bar and north arrow in that projection.
 | `fetch_labels.py` | Arabic place names and the canal geometries |
 | `analyse.py` | LST, indices, land cover, zones, 500 m grid, statistics |
 | `transects.py` | the three cross-sections, saved but not drawn on the sheet |
-| `render_sheet.py` | the delivered sheet, PNG at 300 dpi and PDF |
+| `render_sheet.py` | the Arabic sheet, PNG at 300 dpi and PDF |
+| `render_sheet_en.py` | the English sheet, same figure and geometry |
 | `stats.json` | every number quoted above |
 | `grid.csv` | the 500 m cells: LST, NDVI, fractions, building count |
 | `rings.csv` | LST by distance ring from the boundary |
@@ -175,7 +185,8 @@ map carries its scale bar and north arrow in that projection.
 | `metadata.json` | the scenes used, their ids and the STAC query |
 | `tanta_boundary.geojson` | the city boundary |
 | `egypt_outline.geojson` | the locator outline |
-| `tanta_uhi_sheet.png` / `.pdf` | the deliverable |
+| `tanta_uhi_sheet_en.png` / `.pdf` | the sheet in English, the figure published above |
+| `tanta_uhi_sheet_ar.png` / `.pdf` | the same sheet in Arabic |
 | the four IBM Plex Sans Arabic weights and `OFL.txt` | |
 | `DATA_LICENCE.md` | licences of every input |
 
@@ -189,7 +200,8 @@ python fetch_places.py   # label points
 python fetch_labels.py   # Arabic names, canal lines
 python analyse.py        # LST, indices, zones, grid, statistics
 python transects.py      # cross-sections
-python render_sheet.py   # writes the PNG and the PDF
+python render_sheet.py      # writes the Arabic PNG and PDF
+python render_sheet_en.py   # writes the English PNG and PDF
 ```
 
 Everything is plain Python: rasterio for the imagery, geopandas and shapely for the
