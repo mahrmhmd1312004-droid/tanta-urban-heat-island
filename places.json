@@ -1,0 +1,233 @@
+[
+ {
+  "osm_id": 2742102194,
+  "name_ar": "طنطا",
+  "name_en": "Tanta",
+  "place": "city",
+  "population": "429503",
+  "lat": 30.7833666,
+  "lon": 30.9982536,
+  "x": 308451.8,
+  "y": 3407306.8
+ },
+ {
+  "osm_id": 768565824,
+  "name_ar": "الانبوطين",
+  "name_en": "Baqlula",
+  "place": "village",
+  "population": null,
+  "lat": 30.783056,
+  "lon": 31.0875,
+  "x": 316992.8,
+  "y": 3407123.0
+ },
+ {
+  "osm_id": 13892683947,
+  "name_ar": "الجميزة",
+  "name_en": null,
+  "place": "village",
+  "population": null,
+  "lat": 30.7893075,
+  "lon": 31.1267308,
+  "x": 320759.1,
+  "y": 3407752.5
+ },
+ {
+  "osm_id": 769127783,
+  "name_ar": "الجهرية",
+  "name_en": "Al Guhariya",
+  "place": "village",
+  "population": null,
+  "lat": 30.797778,
+  "lon": 30.963333,
+  "x": 305138.7,
+  "y": 3408964.7
+ },
+ {
+  "osm_id": 1093710521,
+  "name_ar": "السنطة",
+  "name_en": "Al-Santa",
+  "place": "town",
+  "population": null,
+  "lat": 30.7289818,
+  "lon": 31.1191356,
+  "x": 319919.9,
+  "y": 3401077.6
+ },
+ {
+  "osm_id": 768565935,
+  "name_ar": "بابل",
+  "name_en": "Babil",
+  "place": "village",
+  "population": null,
+  "lat": 30.686944,
+  "lon": 30.997778,
+  "x": 308215.3,
+  "y": 3396618.9
+ },
+ {
+  "osm_id": 768812436,
+  "name_ar": "برما",
+  "name_en": "Birma",
+  "place": "town",
+  "population": null,
+  "lat": 30.8454682,
+  "lon": 30.9071055,
+  "x": 299856.9,
+  "y": 3414350.9
+ },
+ {
+  "osm_id": 768812444,
+  "name_ar": "بريك الحجر",
+  "name_en": "Nawaj",
+  "place": "village",
+  "population": null,
+  "lat": 30.866389,
+  "lon": 31.003889,
+  "x": 309155.5,
+  "y": 3416500.6
+ },
+ {
+  "osm_id": 10559336036,
+  "name_ar": "بلوس الهوى",
+  "name_en": "Belous Al Hawa",
+  "place": "village",
+  "population": null,
+  "lat": 30.707632,
+  "lon": 31.1046511,
+  "x": 318492.9,
+  "y": 3398734.4
+ },
+ {
+  "osm_id": 10559336035,
+  "name_ar": "تطاي",
+  "name_en": null,
+  "place": "village",
+  "population": null,
+  "lat": 30.695624,
+  "lon": 31.0996178,
+  "x": 317988.2,
+  "y": 3397411.4
+ },
+ {
+  "osm_id": 768565933,
+  "name_ar": "تلا",
+  "name_en": "Tala",
+  "place": "town",
+  "population": null,
+  "lat": 30.68002,
+  "lon": 30.943393,
+  "x": 302990.9,
+  "y": 3395945.6
+ },
+ {
+  "osm_id": 1111494733,
+  "name_ar": "دفرة",
+  "name_en": "Difrah",
+  "place": "village",
+  "population": null,
+  "lat": 30.7265806,
+  "lon": 31.0245514,
+  "x": 310857.7,
+  "y": 3400967.2
+ },
+ {
+  "osm_id": 768601108,
+  "name_ar": "دمشيت",
+  "name_en": "Damsheet",
+  "place": "village",
+  "population": null,
+  "lat": 30.883333,
+  "lon": 31.033333,
+  "x": 312004.3,
+  "y": 3418328.9
+ },
+ {
+  "osm_id": 768812445,
+  "name_ar": "سبرباي",
+  "name_en": "Sibirbai",
+  "place": "village",
+  "population": null,
+  "lat": 30.820833,
+  "lon": 31.010278,
+  "x": 309676.6,
+  "y": 3411439.6
+ },
+ {
+  "osm_id": 9175462147,
+  "name_ar": "عزبة ابو رابيه",
+  "name_en": "Ezbet Abu Rabiah",
+  "place": "village",
+  "population": null,
+  "lat": 30.864156,
+  "lon": 31.0352008,
+  "x": 312145.4,
+  "y": 3416199.9
+ },
+ {
+  "osm_id": 768812434,
+  "name_ar": "عزبة الإصلاح",
+  "name_en": "Ezbet Salih",
+  "place": "village",
+  "population": null,
+  "lat": 30.8364262,
+  "lon": 30.9966648,
+  "x": 308405.1,
+  "y": 3413191.5
+ },
+ {
+  "osm_id": 768565921,
+  "name_ar": "كفر أبو داوود",
+  "name_en": "Kafr Abu Daud",
+  "place": "village",
+  "population": null,
+  "lat": 30.7489166,
+  "lon": 31.0199698,
+  "x": 310462.7,
+  "y": 3403451.0
+ },
+ {
+  "osm_id": 768812364,
+  "name_ar": "كفر الصعائدة",
+  "name_en": "Kafr al Saayidah",
+  "place": "village",
+  "population": null,
+  "lat": 30.8444282,
+  "lon": 30.8789749,
+  "x": 297164.0,
+  "y": 3414286.3
+ },
+ {
+  "osm_id": 768565931,
+  "name_ar": "كفر شيخ سليم",
+  "name_en": "Kafr Elsheikh Sleem",
+  "place": "village",
+  "population": null,
+  "lat": 30.7375,
+  "lon": 30.973056,
+  "x": 305948.1,
+  "y": 3402265.7
+ },
+ {
+  "osm_id": 769129758,
+  "name_ar": "منيل الهويشات",
+  "name_en": "Manyal al Hiweishat",
+  "place": "village",
+  "population": null,
+  "lat": 30.809444,
+  "lon": 30.928056,
+  "x": 301786.7,
+  "y": 3410320.0
+ },
+ {
+  "osm_id": 768812439,
+  "name_ar": "ميت السودان",
+  "name_en": "Mit al Sudan",
+  "place": "village",
+  "population": null,
+  "lat": 30.855278,
+  "lon": 30.983056,
+  "x": 307141.1,
+  "y": 3415304.7
+ }
+]

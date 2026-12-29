@@ -1,0 +1,203 @@
+{
+  "generated_utc": "2026-12-29T16:38:32Z",
+  "source": "USGS Landsat 8-9 Collection 2 Level-2 via Microsoft Planetary Computer STAC",
+  "collection": "landsat-c2-l2",
+  "study_bbox_wgs84": [
+    30.915,
+    30.725,
+    31.075,
+    30.855
+  ],
+  "target_crs": "EPSG:32636 (WGS 84 / UTM zone 36N)",
+  "scenes": [
+    {
+      "role": "primary",
+      "scene_id": "LC08_L2SP_177039_20260713_02_T1",
+      "platform": "landsat-8",
+      "datetime_utc": "2026-07-13T08:29:27.432596Z",
+      "path_row": "177/039",
+      "cloud_cover_pct": 0.0,
+      "sun_elevation_deg": 67.15201718,
+      "collection_category": "T1",
+      "files": [
+        {
+          "asset": "lwir11",
+          "file": "primary_lst.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        },
+        {
+          "asset": "red",
+          "file": "primary_red.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        },
+        {
+          "asset": "nir08",
+          "file": "primary_nir.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        },
+        {
+          "asset": "swir16",
+          "file": "primary_swir1.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        },
+        {
+          "asset": "blue",
+          "file": "primary_blue.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        },
+        {
+          "asset": "green",
+          "file": "primary_green.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        },
+        {
+          "asset": "qa_pixel",
+          "file": "primary_qa.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "extra1",
+      "scene_id": "LC08_L2SP_177039_20260729_02_T1",
+      "platform": "landsat-8",
+      "datetime_utc": "2026-07-29T08:29:38.355095Z",
+      "path_row": "177/039",
+      "cloud_cover_pct": 0.0,
+      "sun_elevation_deg": 65.49163367,
+      "collection_category": "T1",
+      "files": [
+        {
+          "asset": "lwir11",
+          "file": "extra1_lst.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        }
+      ]
+    },
+    {
+      "role": "extra2",
+      "scene_id": "LC08_L2SP_177039_20260915_02_T1",
+      "platform": "landsat-8",
+      "datetime_utc": "2026-09-15T08:29:55.568247Z",
+      "path_row": "177/039",
+      "cloud_cover_pct": 0.0,
+      "sun_elevation_deg": 56.24004836,
+      "collection_category": "T1",
+      "files": [
+        {
+          "asset": "lwir11",
+          "file": "extra2_lst.tif",
+          "crs": "EPSG:32636",
+          "width": 519,
+          "height": 490,
+          "res_m": [
+            30.0,
+            30.0
+          ],
+          "bounds_utm36n": [
+            300345.0,
+            3400695.0,
+            315915.0,
+            3415395.0
+          ]
+        }
+      ]
+    }
+  ]
+}
